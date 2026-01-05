@@ -1,0 +1,77 @@
+{
+    "routes": [
+        {
+            "id": "R001",
+            "origin": "Mumbai",
+            "destination": "Delhi",
+            "distance_km": 1400,
+            "transport_types": [
+                "flight",
+                "train",
+                "car"
+            ]
+        },
+        {
+            "id": "R002",
+            "origin": "Bangalore",
+            "destination": "Delhi",
+            "distance_km": 2100,
+            "transport_types": [
+                "flight",
+                "train"
+            ]
+        },
+        {
+            "id": "R003",
+            "origin": "Mumbai",
+            "destination": "Pune",
+            "distance_km": 150,
+            "transport_types": [
+                "train",
+                "bus",
+                "car",
+                "bike"
+            ]
+        }
+    ],
+    "schedules": {
+        "flight": [
+            {
+                "display_id": "6E-555",
+                "provider": "IndiGo",
+                "departure_time": "10:00",
+                "duration_hours": 2,
+                "base_price_multiplier": 5
+            },
+            {
+                "display_id": "AI-101",
+                "provider": "Air India",
+                "departure_time": "14:00",
+                "duration_hours": 2,
+                "base_price_multiplier": 6
+            }
+        ],
+        "train": [
+            {
+                "display_id": "12951",
+                "provider": "Rajdhani Express",
+                "departure_time": "17:00",
+                "duration_hours": 16,
+                "base_price_multiplier": 1.5
+            },
+            {
+                "display_id": "12009",
+                "provider": "Shatabdi Express",
+                "departure_time": "06:00",
+                "duration_hours": 6,
+                "base_price_multiplier": 1.2
+            }
+        ]
+    },
+    "pricing_rules": {
+        "flight_base_rate_per_km": 3,
+        "train_base_rate_per_km": 1,
+        "cab_base_rate_per_km": 12,
+        "bus_base_rate_per_km": 2
+    }
+}
